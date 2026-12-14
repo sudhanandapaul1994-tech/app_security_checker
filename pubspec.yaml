@@ -2,7 +2,6 @@ name: app_security_checker
 description: "Selectable Android security checks for Flutter, including root, emulator, ADB, debugger and date tampering, plus screenshot blocking."
 version: 0.1.0
 repository: https://github.com/<your-username>/app_security_checker
-homepage:
 
 environment:
   sdk: ^3.13.5
